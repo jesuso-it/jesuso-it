@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hola, soy Jesús Ortega 👋
 
-<!--
-**jesuso-it/jesuso-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de Sistemas con experiencia en soporte IT, administración de infraestructura, redes corporativas, monitorización y seguridad perimetral.
 
-Here are some ideas to get you started:
+Este GitHub está orientado a documentar laboratorios prácticos de infraestructura IT, sistemas, redes, monitorización y automatización, basados en escenarios reales recreados en entornos controlados y sin datos sensibles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de interés
+
+- Soporte IT N2/N3
+- Administración de sistemas
+- Infraestructura IT
+- Windows Server / Active Directory
+- DNS, DHCP y GPO
+- Redes LAN, VLAN, VPN y WiFi
+- FortiGate y seguridad perimetral
+- Zabbix y monitorización
+- Automatización con PowerShell y Python
+- Inventario IT y documentación técnica
+
+## Laboratorios destacados
+
+| Laboratorio | Descripción | Estado |
+|---|---|---|
+| Zabbix Monitoring Lab | Monitorización básica de infraestructura IT con Zabbix | En desarrollo |
+| Active Directory Lab | Windows Server, AD, DNS, DHCP y GPO | Próximamente |
+| Network Segmentation Lab | VLAN, routing y segmentación de red | Próximamente |
+| FortiGate Lab | Políticas firewall, NAT, VPN y seguridad perimetral | Próximamente |
+| IT Automation Scripts | Automatización básica para tareas IT | Próximamente |
+| NAS Backup Lab | Copias de seguridad y almacenamiento en red | Próximamente |
+
+## Objetivo profesional
+
+Seguir reforzando mi perfil hacia posiciones de Administrador de Sistemas, Técnico de Sistemas, IT Support Engineer, Infrastructure Engineer e IT Operations.
+
+## Contacto
+
+- LinkedIn: https://www.linkedin.com/in/jesus-ortega31/
+- Email: jesus.ortega.it@gmail.com
