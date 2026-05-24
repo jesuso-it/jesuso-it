@@ -22,7 +22,7 @@ Este GitHub está orientado a documentar laboratorios prácticos de infraestruct
 | Laboratorio | Descripción | Estado |
 |---|---|---|
 | Zabbix Monitoring Lab | Monitorización básica de infraestructura IT con Zabbix | En desarrollo |
-| Active Directory Lab | Windows Server, AD, DNS, DHCP y GPO | Próximamente |
+| Active Directory Lab | Windows Server, AD, DNS, DHCP y GPO | En desarrollo |
 | Network Segmentation Lab | VLAN, routing y segmentación de red | Próximamente |
 | FortiGate Lab | Políticas firewall, NAT, VPN y seguridad perimetral | Próximamente |
 | IT Automation Scripts | Automatización básica para tareas IT | Próximamente |
